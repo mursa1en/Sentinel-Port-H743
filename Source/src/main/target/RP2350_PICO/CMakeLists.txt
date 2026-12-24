@@ -1,1 +1,0 @@
-target_rp2350(RP2350_PICO)
