@@ -30,16 +30,16 @@
 // *************** SPI1 Gyro & ACC *******************
 
 #define USE_SPI
-#define USE_SPI_DEVICE_1
-#define SPI1_SCK_PIN            PA5
-#define SPI1_MISO_PIN           PA6
-#define SPI1_MOSI_PIN           PA7
-#define SPI1_NSS_PIN            PA4
+#define USE_SPI_DEVICE_2
+#define SPI2_SCK_PIN            PB13
+#define SPI2_MISO_PIN           PB14
+#define SPI2_MOSI_PIN           PB15
+#define SPI2_NSS_PIN            PB12
 
-#define USE_IMU_MPU6000
-#define IMU_MPU6000_ALIGN       CW0_DEG
-#define MPU6000_CS_PIN          SPI1_NSS_PIN
-#define MPU6000_SPI_BUS         BUS_SPI1
+#define USE_IMU_MPU6500
+#define IMU_MPU6500_ALIGN       CW0_DEG
+#define MPU6500_CS_PIN          SPI2_NSS_PIN
+#define MPU6500_SPI_BUS         BUS_SPI2
 
 // *************** I2C1 Baro/Mag *********************
 #define USE_I2C
@@ -64,11 +64,11 @@
 #define RANGEFINDER_I2C_BUS     BUS_I2C1
 
 // *************** SPI2 ***********************
-#define USE_SPI_DEVICE_2
-#define SPI2_SCK_PIN            PB13
-#define SPI2_MISO_PIN           PB14
-#define SPI2_MOSI_PIN           PB15
-#define SPI2_NSS_PIN            PB12
+//#define USE_SPI_DEVICE_2
+//#define SPI2_SCK_PIN            PB13
+//#define SPI2_MISO_PIN           PB14
+//#define SPI2_MOSI_PIN           PB15
+//#define SPI2_NSS_PIN            PB12
 
 // *************** SPI3 BLACKBOX *******************
 #define USE_SPI_DEVICE_3

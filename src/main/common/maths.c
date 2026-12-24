@@ -25,6 +25,10 @@
 #include "quaternion.h"
 #include "platform.h"
 
+#ifndef RP2350_FAST_CODE
+#define RP2350_FAST_CODE
+#endif
+
 #ifdef USE_ARM_MATH
 #include "arm_math.h"
 #endif

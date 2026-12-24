@@ -58,29 +58,29 @@
 #define BMI088_ACC_EXTI_PIN     PD4
 
 // *************** SPI4 IMU1 ICM42688 or BMI270 **************
-#define USE_SPI_DEVICE_4
-#define SPI4_SCK_PIN            PE12
-#define SPI4_MISO_PIN           PE13
-#define SPI4_MOSI_PIN           PE14
-#define SPI4_NSS_PIN           PC13
-
-#define IMU_ICM42688_1_ALIGN      CW90_DEG_FLIP
-#define ICM42688_1_SPI_BUS        BUS_SPI4
-#define ICM42688_1_CS_PIN         SPI4_NSS_PIN
-
-#define IMU_BMI270_ALIGN        CW270_DEG_FLIP
-#define BMI270_SPI_BUS          BUS_SPI4
-#define BMI270_CS_PIN           SPI4_NSS_PIN
-
-// *************** SPI2 OSD ***********************
 #define USE_SPI_DEVICE_2
 #define SPI2_SCK_PIN            PB13
 #define SPI2_MISO_PIN           PB14
 #define SPI2_MOSI_PIN           PB15
+#define SPI_NSS_PIN             PB12
 
-#define USE_MAX7456
-#define MAX7456_SPI_BUS         BUS_SPI2
-#define MAX7456_CS_PIN          PB12
+#define IMU_ICM42688_1_ALIGN      CW90_DEG_FLIP
+#define ICM42688_1_SPI_BUS        BUS_SPI2
+#define ICM42688_1_CS_PIN         SPI2_NSS_PIN
+
+#define IMU_BMI270_ALIGN        CW270_DEG_FLIP
+#define BMI270_SPI_BUS          BUS_SPI2
+#define BMI270_CS_PIN           SPI2_NSS_PIN
+
+// *************** SPI2 OSD ***********************
+//#define USE_SPI_DEVICE_2
+//#define SPI2_SCK_PIN            PB13
+//#define SPI2_MISO_PIN           PB14
+#//define SPI2_MOSI_PIN           PB15
+
+//#define USE_MAX7456
+//#define MAX7456_SPI_BUS         BUS_SPI2
+//#define MAX7456_CS_PIN          PB12
 
 // *************** I2C /Baro/Mag *********************
 #define USE_I2C
@@ -184,14 +184,6 @@
 #define CURRENT_METER_SCALE         160
 
 #define USE_SERIAL_4WAY_BLHELI_INTERFACE
-
-// *************** CANBUS ****************************
-// CAN bus pins - sourced from ArduPilot board definition
-// Uncomment to enable DroneCAN support (requires custom build)
-// #define USE_DRONECAN
-// #define CAN1_RX                 PD0
-// #define CAN1_TX                 PD1
-// #define CAN1_STANDBY            PD3
 
 #define TARGET_IO_PORTA (0xffff & ~(BIT(14) | BIT(13)))
 #define TARGET_IO_PORTB 0xffff

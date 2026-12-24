@@ -1,0 +1,2 @@
+
+target_stm32h743xi(SENTINELH743 HSE_MHZ 25)
